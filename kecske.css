@@ -1,0 +1,56 @@
+*{
+    box-sizing: border-box;
+}
+
+header{
+    grid-area: h;
+}
+
+aside#bal{
+    grid-area: b;
+}
+
+aside#jobb{
+    grid-area: j;
+}
+
+article{
+    grid-area: a;
+}
+
+footer{
+    grid-area: f;
+}
+
+
+main{
+    display: grid;
+    grid-template-areas: "h h h"
+                        "b a j"
+                        "f f f" ;
+    grid-template-columns: 200px auto 200px;
+}
+
+img{
+    width: 100px;
+}
+
+#csonak{
+    background-image: url("kepek/csonak.png");
+    height: 100%;
+    background-repeat: no-repeat;
+
+}
+
+article{
+    background-color: aqua;
+}
+
+.border{
+    border: 2px solid red;
+}
+
+.be{
+
+}
+
