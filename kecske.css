@@ -15,7 +15,11 @@ aside#jobb{
 }
 
 article{
+    display: flex;
     grid-area: a;
+    flex-direction: row;
+    justify-content: space-between;
+    
 }
 
 footer{
@@ -32,25 +36,38 @@ main{
 }
 
 img{
-    width: 100px;
+    width: 150px;
+    border: 2px solid white;
 }
 
 #csonak{
     background-image: url("kepek/csonak.png");
     height: 100%;
     background-repeat: no-repeat;
-
+    background-size:contain;
+    flex: 0 0 80%;
+    background-position: left;
+    text-align: left;
 }
 
 article{
     background-color: aqua;
+    height: 450px;
+    width: 100%;
 }
 
 .border{
     border: 2px solid red;
 }
 
-.be{
+#bnyil{
+    font-size: 50px;
+    align-content: center;
+}
 
+#jnyil{
+    font-size: 50px;
+    align-content: center;
+    justify-items: flex-end;
 }
 
